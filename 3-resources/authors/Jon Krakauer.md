@@ -1,0 +1,4 @@
+---
+tags: author
+---
+# Jon Krakauer
