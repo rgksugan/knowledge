@@ -19,3 +19,6 @@ by [[Eric Ries]]
 
 ## Bibliography
 [Eric Ries]: <../authors/Eric Ries> "Eric Ries"
+
+## Abbreviations
+* CFO - Chief Finance Officer
