@@ -15,5 +15,7 @@ by [[Eric Ries]]
 
 > Startups do not yet know who their customer is or what their product should be.
 
+> The goal of a startup is to figure out the right thing to build—the thing customers want and will pay for—as quickly as possible.
+
 ## Bibliography
 [Eric Ries]: <../authors/Eric Ries> "Eric Ries"
