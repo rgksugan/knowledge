@@ -24,9 +24,9 @@ Two rules matter most:
 
 ### 1. Find the note
 
-Attach the repo with push access, clone it if needed, fetch the latest `master`, and look for the book. Read the current note so nothing is added twice. If there is no note, plan a new one from the template with the tags, author, title and sub-title filled in, and include it in the text shown for approval.
+Use the local copy of the repo, or clone it if there is none. Fetch the latest `master` and look for the book. Read the current note so nothing is added twice. If there is no note, plan a new one from the template with the tags, author, title and sub-title filled in, and include it in the text shown for approval.
 
-If the Mac is reachable, run `git --no-optional-locks status -sb` there. He often keeps unfinished notes uncommitted. If the book he is asking about has uncommitted changes on the Mac, tell him and ask how to combine them before editing.
+Run `git status -sb` in `~/play/knowledge` if you can reach it. He often keeps unfinished notes uncommitted. If the book he is asking about has uncommitted changes there, tell him and ask how to combine them before editing.
 
 If he hasn't said which book the photos are from, look for the title in the page headers. Ask if it isn't clear.
 
@@ -69,18 +69,17 @@ After the yes:
 5. Push to `master`. Never force push.
 6. Check that the "Deploy Quartz site to GitHub Pages" run succeeded.
 
-If the push is refused for access, the usual cause is that the Claude GitHub App doesn't include this repo. Ask him to add `knowledge` under Repository access at https://github.com/apps/claude/installations/select_target, then try again.
+If the push is refused, do not work around it. Tell him the exact reason and which access is missing. If you have no way to push, leave the commit ready and give him the command to run.
 
-### 6. Sync the Mac
+### 6. Sync his local copy
 
-If the Mac is reachable, bring `~/play/knowledge` up to date so it doesn't fall behind:
+Skip this if you worked directly in `~/play/knowledge`. If you worked in another clone and can reach his Mac, bring the local copy up to date:
 
-- Fetch over HTTPS, because SSH doesn't work from that shell: `git fetch https://github.com/rgksugan/knowledge master:refs/remotes/origin/master`
-- Then `git merge --ff-only origin/master`. Git needs delete permission for the folder to replace its own files.
+- Fetch, then run `git merge --ff-only origin/master`. If SSH is not available, fetch over HTTPS: `git fetch https://github.com/rgksugan/knowledge master:refs/remotes/origin/master`
 - Compare checksums of his uncommitted files before and after. Never commit, stash or change them.
 - If the fast-forward isn't possible, stop and tell him.
 
-If the Mac is offline, skip this and say so in one line.
+If you can't reach the Mac, say so in one line.
 
 ## Replying
 
