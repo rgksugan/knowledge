@@ -51,7 +51,7 @@ by [[Nir Eyal]]
 > Avoiding pain is a key motivator in all species.
 
 ## Contents
-<img style="display: block; margin-left: auto; margin-right: auto; width: 80%;" src="../../assets/images/hook-model.png" alt="The Hooked Model: trigger, action, variable reward, investment, then back to trigger" />
+<img style="display: block; margin-left: auto; margin-right: auto; width: 80%;" src="https://rgksugan.github.io/knowledge/assets/images/hook-model.png" alt="The Hooked Model: trigger, action, variable reward, investment, then back to trigger" />
 
 **Types of external triggers**
 

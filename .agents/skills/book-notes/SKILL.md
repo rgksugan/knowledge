@@ -52,10 +52,10 @@ Use the book's own names for its ideas. Say which explanations come from general
 
 ### 4. Images, only if he asks
 
-Draw an original, simple diagram; do not copy the book's figure. Send it to him and wait for a yes before it goes in the repo. Save it as a PNG in `assets/images/` and add it like this:
+Draw an original, simple diagram; do not copy the book's figure. Send it to him and wait for a yes before it goes in the repo. Save it as a PNG in `assets/images/` and add it with the full URL, because `../../assets/` paths break on the site:
 
 ```html
-<img style="display: block; margin-left: auto; margin-right: auto; width: 80%;" src="../../assets/images/NAME.png" alt="DESCRIPTION" />
+<img style="display: block; margin-left: auto; margin-right: auto; width: 80%;" src="https://rgksugan.github.io/knowledge/assets/images/NAME.png" alt="DESCRIPTION" />
 ```
 
 ### 5. Commit and push
@@ -67,7 +67,7 @@ After the yes:
 3. Check the diff has only the approved text.
 4. Commit only this book's files, using the author name and email from the repo's recent commits. Message style: `docs: Add highlights to <Book Title>`.
 5. Push to `master`. Never force push.
-6. Check that the "Deploy Quartz site to GitHub Pages" run succeeded.
+6. Check that the "Deploy Quartz site to GitHub Pages" run succeeded, then open the page at `https://rgksugan.github.io/knowledge/3-resources/books/<Book-Title>` (spaces become hyphens). Check that the new text and any image show, and give him the link.
 
 If the push is refused, do not work around it. Tell him the exact reason and which access is missing. If you have no way to push, leave the commit ready and give him the command to run.
 
