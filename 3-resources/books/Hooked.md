@@ -50,6 +50,12 @@ by [[Nir Eyal]]
 
 > Avoiding pain is a key motivator in all species.
 
+> Finding customers' internal triggers requires learning more about people than what they can tell you in a survey, though. It requires digging deeper to understand how your users feel.
+
+> The ultimate goal of a habit-forming product is to solve the user's pain by creating an association so that the user identifies the company's product or service as the source of relief.
+
+> You'll often find that people's declared preferences—what they say they want—are far different from their revealed preferences—what they actually do.
+
 ## Contents
 <img style="display: block; margin-left: auto; margin-right: auto; width: 80%;" src="https://rgksugan.github.io/knowledge/assets/images/hook-model.png" alt="The Hooked Model: trigger, action, variable reward, investment, then back to trigger" />
 
@@ -72,7 +78,9 @@ by [[Nir Eyal]]
 
 ## Abbreviations
 * CLTV - Customer Lifetime Value
+* FOMO - Fear Of Missing Out
 
 ## Characters
 
 ## Bibliography
+* Just Enough Research - Erika Hall
