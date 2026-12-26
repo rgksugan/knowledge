@@ -56,6 +56,20 @@ by [[Nir Eyal]]
 
 > You'll often find that people's declared preferences—what they say they want—are far different from their revealed preferences—what they actually do.
 
+> To initiate action, doing must be easier than thinking. Remember, a habit is a behavior done with little or no conscious thought. The more effort—either physical or mental—required to perform the desired action, the less likely it is to occur.
+
+> All humans are motivated to seek pleasure and avoid pain; to seek hope and avoid fear; and finally, to seek social acceptance and avoid rejection. - BJ Fogg
+
+> Sex sells.
+
+> Context also shapes perception. In a social experiment, world-class violinist Joshua Bell decided to play a free impromptu concert in a Washington, D.C., subway station. Bell regularly sells out venues such as the Kennedy Center and Carnegie Hall for hundreds of dollars per ticket, but when placed in the context of the D.C. subway, his music fell upon deaf ears. Almost nobody knew they were walking past one of the most talented musicians in the world.
+
+> The mind takes shortcuts informed by our surroundings to make quick and sometimes erroneous judgments.
+
+> People often anchor to one piece of information when making a decision.
+
+> The study demonstrates the endowed progress effect, a phenomenon that increases motivation as people believe they are nearing a goal.
+
 ## Contents
 <img style="display: block; margin-left: auto; margin-right: auto; width: 80%;" src="https://rgksugan.github.io/knowledge/assets/images/hook-model.png" alt="The Hooked Model: trigger, action, variable reward, investment, then back to trigger" />
 
@@ -70,6 +84,8 @@ by [[Nir Eyal]]
 
 **Viral Cycle Time:** the time it takes a user to invite another user
 
+**Endowed progress effect:** in a car wash test, customers whose punch card came with two free punches had an 82% higher completion rate than those with a blank card, though both groups had to buy eight washes.
+
 ## The Book in 3 Sentences
 
 ## Who Should Read It?
@@ -79,6 +95,9 @@ by [[Nir Eyal]]
 ## Abbreviations
 * CLTV - Customer Lifetime Value
 * FOMO - Fear Of Missing Out
+* BBS - Bulletin Board Systems
+* RSS - Really Simple Syndication
+* fMRI - Functional Magnetic Resonance Imaging
 
 ## Characters
 
