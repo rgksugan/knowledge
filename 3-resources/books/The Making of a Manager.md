@@ -30,8 +30,6 @@ by [[Julie Zhuo]]
 
 > If you don’t believe in your heart of hearts that someone can succeed, it will be impossible for you to convey your strong belief in them.
 
-> We are more than the output of our work on a particular team at a particular moment in time, and true respect reflects that.
-
 > Your job as a manager isn’t to dole out advice or “save the day”—it’s to empower your report to find the answer herself.
 
 > As a manager, your perspective on how your report is doing carries far more weight than his perspective on how you are doing.
