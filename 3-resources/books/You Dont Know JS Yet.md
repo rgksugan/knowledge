@@ -14,8 +14,6 @@ by [[Kyle Simpson]]
 
 > JS is a multi-paradigm language, meaning the syntax and capabilities allow a developer to mix and match (and bend and reshape!) concepts from various major paradigms, such as procedural, object-oriented (OO/classes), and functional (FP).
 
-> JS is a compiled language, meaning the tools (including the JS engine) process and verify a program (reporting any errors!) before it executes.
-
 > Since JS treats files as programs, one file may fail (during parse/compile or execution) and that will not necessarily prevent the next file from being processed.
 
 > Closure is when a function remembers and continues to access variables from outside its scope, even when the function is executed in a different scope.
