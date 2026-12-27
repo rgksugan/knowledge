@@ -14,8 +14,6 @@ by [[Vladimir Ilyich Lenin]]
 
 > Capitalism has grown into a world system of colonial oppression and of the financial strangulation of the overwhelming majority of the population of the world by a handful of “advanced” countries. And this “booty” is shared between two or three powerful world plunderers armed to the teeth (America, Great Britain, Japan), who are drawing the whole world into their war over the division of their booty.
 
-> Concentration of production, however, is much more intense than the concentration of workers, since labour in the large enterprises is much more productive.
-
 > Less than one-hundredth of the total number of enterprises utilise more than three-fourths of the total amount of steam and electric power!
 
 > The transformation of competition into monopoly is one of the most important, if not the most important—phenomena of modern capitalist economy.
