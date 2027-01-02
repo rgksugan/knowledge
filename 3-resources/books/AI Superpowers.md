@@ -26,7 +26,7 @@ by [[Kai-Fu Lee]]
 
 > Deep learning is what's known as "narrow AI" - intelligence that takes data from one specific domain and applies it to optimizing one specific outcome. While impressive, it is still a far cry from "general AI," the all-purpose technology that can do everything a human can.
 
-> For centuries, human be-ings have filled their days by working: trading their time and sweat for shelter and food. We've built deeply entrenched cultural values around this exchange, and many of us have been conditioned to derive our sense of self-worth from the act of daily work. The rise of artificial intelligence will challenge these values and threatens to undercut that sense of life-purpose in a vanishingly short window of time.
+> For centuries, human beings have filled their days by working: trading their time and sweat for shelter and food. We've built deeply entrenched cultural values around this exchange, and many of us have been conditioned to derive our sense of self-worth from the act of daily work. The rise of artificial intelligence will challenge these values and threatens to undercut that sense of life-purpose in a vanishingly short window of time.
 
 > The free market is supposed to be self-correcting, but these self-correcting mechanisms break down in an economy driven by artificial intelligence.
 
