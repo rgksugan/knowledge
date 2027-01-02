@@ -33,6 +33,18 @@ by [[Eric Ries]]
 
 > Intuit invested in systems that increased the speed at which tests could be built, deployed, and analyzed.
 
+> Unfortunately, "learning" is the oldest excuse in the book for a failure of execution.
+
+> Metcalfe's law: the value of a network as a whole is proportional to the square of the number of participants. In other words, the more people in the network, the more valuable the network.
+
+> I've come to believe that learning is the essential unit of progress for startups.
+
+> The irony is that it is often easier to raise money or acquire other resources when you have zero revenue, zero customers, and zero traction than when you have a small amount. Zero invites imagination, but small numbers invite questions about whether large numbers will ever materialize.
+
+> The way forward is to learn to see every startup in any industry as a grand experiment. The question is not "Can this product be built?" In the modern economy, almost any product that can be imagined can be built. The more pertinent questions are "Should this product be built?" and "Can we build a sustainable business around this set of products and services?"
+
+> Systematically breaking down a business plan into its component parts and testing each part empirically.
+
 ## Bibliography
 * The Innovator's Dilemma - Clayton Christensen
 
@@ -42,3 +54,6 @@ by [[Eric Ries]]
 * CFO - Chief Finance Officer
 * P&L - Profit and Loss Statement
 * CEO - Chief Executive Officer
+* IM - Instant Messaging
+* 3D - Three-Dimensional
+* PR - Public Relations
